@@ -27,15 +27,13 @@
 *Large tech company
 * Turn off: confusing tech stack.
 *When the posting clearly shows a lack of understanding of the industry.  
-   * i.e., 10 years of React experience required
+  * i.e., 10 years of React experience required
 1. Which method do you used the most/least? why?
 * Peer to peer networking.
   *Best feedback
   * reliable
   * They know who he is already and can vouch for him
   * has many friends and family
-
-
 ### Needs & Frustrations
 1. What helps you decide to respond to a job posting?
 *Easy to apply
