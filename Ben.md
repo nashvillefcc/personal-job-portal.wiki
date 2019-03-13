@@ -46,14 +46,15 @@
 *Ambiguous postings.  No details.  Or contradictions.
   * Junior dev wanted.  4 years experience required.
   * Full-stack developer wanted.  No info on tech stack.
-*When the posting seems insincere.  It feels like the company is just fishing to get as many people as possible to submit a resume so that they can choose from a larger pool.
-*Not clearly laid out what a junior developer is. 6 months of learning? 2 years of experience. (may not belong here)
-1. What's your biggest fear about the job search phase?
+*When the posting seems insincere.  It feels like the company is just fishing to get as many people as possible to 
+  submit a resume so that they can choose from a larger pool.
+*Not clearly laid out what a junior developer is. 6 months of learning? 2 years of experience. (may not belong 
+  here.
+1.What's your biggest fear about the job search phase?
 *wasting time with poor leads
 *not getting a job for many months. (friend of his has been looking for 8 months now)
 *Not getting any callbacks or promises.
 *Being under-paid.
-
 ### Goals
 1. What kind of job are you/would you be looking for now?
 *Good pay (wife not working and 1 daughter who is 3y/o)
