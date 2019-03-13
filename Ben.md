@@ -71,7 +71,6 @@
 *remote or onsite
 *contract?
 *recruiter or company
-*
 1. What kind of information would help you improve your chances of finding the right job?
 *If they will hire junior devs
 *Benefits
