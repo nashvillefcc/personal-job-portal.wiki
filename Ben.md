@@ -36,8 +36,8 @@
   * has many friends and family
 ### Needs & Frustrations
 1. What helps you decide to respond to a job posting?
-*Easy to apply
-*If it is a large company. (He is looking for mentorship.)
+*Easy to apply.
+*If it is a large company. He is looking for mentorship.
 1. What is most frustrating about searching for jobs online? 
 *Job boards have slow turn around.
 *No details of benefits.
