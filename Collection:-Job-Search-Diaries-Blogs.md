@@ -8,3 +8,5 @@ Data we are looking for:
 * User Goals
 * User Key Behaviors
 * User Demographics (if possible)
+
+1. link to article interview 
