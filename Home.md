@@ -1,4 +1,4 @@
-Welcome to the personal-job-portal wiki!
+Welcome to the personal-job-portal wiki! This is in the organizational style of BulletJournal but with links instead of page numbers.
 
 ## Table of Contents
 
