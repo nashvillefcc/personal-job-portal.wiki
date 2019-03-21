@@ -2,6 +2,8 @@ Welcome to the personal-job-portal wiki! This is in the organizational style of 
 
 ## Table of Contents
 
+## [Project Timeline](https://github.com/nashvillefcc/personal-job-portal/wiki/Project-Timeline)
+
 ### Phase 1: UX Research
 1. Hypothesized Persona
 1. Interview Questions
