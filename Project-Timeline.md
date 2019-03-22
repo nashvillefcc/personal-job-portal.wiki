@@ -4,7 +4,12 @@ This is the official timeline for the Personal Job Portal.
 
 ## Timeline
 ### Phase 1 - UX Discovery Research
-**Milestone #** - User Interviews & Maps
+**Milestone 1** - User Interviews & Maps
+Deliverables:
+* Hypothetical User Map
+* User Interview (minimum of 5)
+* Individual User Maps
+* Individual Empathy Maps
 
 **Milestone #** - Persona(s) & Maps
 
@@ -30,3 +35,4 @@ This is the official timeline for the Personal Job Portal.
 ### Phase 3 - Development
 ***
 ### Phase 4 - Deployment
+Goal Deadline January 1, 2020
