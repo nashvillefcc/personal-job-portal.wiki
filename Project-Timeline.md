@@ -5,6 +5,7 @@ This is the official timeline for the Personal Job Portal.
 ## Timeline
 ### Phase 1 - UX Discovery Research
 **Milestone 1** - Persona(s) & Maps
+_Due Date:_ April 3, 2019
 
 Deliverables:
 * Hypothetical User Map
@@ -19,7 +20,8 @@ Deliverables:
    * Persona Empathy Map
    * Persona Journey Map
 
-**Milestone #** - Competitor Analysis
+**Milestone 2** - Competitor Analysis
+_Due Date:_ April 17, 2019
 
 Deliverables:
 * Stakeholder Interview
@@ -27,7 +29,11 @@ Deliverables:
 * Competitor User Testing
 * Competitor Analysis
 
-**Milestone #** - UX Case Study
+**Milestone 3** - UX Discovery Phase Report
+__Due Date:__ May 1, 2019
+Deliverables:
+* UX Discovery Phase Report
+
 ***
 ### Phase 2 - UX/UI Design and Prototyping
 **Milestone #** - Concept Exploration
@@ -45,6 +51,9 @@ Deliverables:
 **Milestone #** - Mockups
 
 **Milestone #** - Prototype
+
+**Milestone #** - UX-UI Case Study
+
 ***
 ### Phase 3 - Development
 ***
