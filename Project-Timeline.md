@@ -4,14 +4,28 @@ This is the official timeline for the Personal Job Portal.
 
 ## Timeline
 ### Phase 1 - UX Discovery Research
-**Milestone 1** - User Interviews & Maps
+**Milestone 1** - Persona(s) & Maps
+
 Deliverables:
 * Hypothetical User Map
-* User Interview (minimum of 5)
-* Individual User Maps
-* Individual Empathy Maps
+* User Interviews (minimum of 5) and for each:
+   * Individual User Maps
+   * Individual Empathy Maps
+* Diary/Blog Studies and for each:
+   * User Maps
+   * Empathy Maps
+* Persona(s) and for each:
+   * Persona Map
+   * Persona Empathy Map
+   * Persona Journey Map
 
-**Milestone #** - Persona(s) & Maps
+**Milestone #** - Competitor Analysis
+
+Deliverables:
+* Stakeholder Interview
+* Stakeholder Constraints and Requirements
+* Competitor User Testing
+* Competitor Analysis
 
 **Milestone #** - UX Case Study
 ***
